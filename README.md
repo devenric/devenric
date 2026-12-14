@@ -18,7 +18,7 @@
 
 <br><br>
 
-### 💻 Stack Tecnológico
+### Stack Tecnológico
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,linux,git&theme=dark&perline=7" /> 
 
